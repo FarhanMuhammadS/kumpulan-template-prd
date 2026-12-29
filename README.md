@@ -9,6 +9,7 @@ Kumpulan template dan contoh Product Requirements Document (PRD) untuk Product M
 | PRD Canvas: What, Who, Why | FigJam | Brainstorming bareng tim sebelum menulis dokumen lengkap | [Buka](https://www.figma.com/board/1lAf0NinYaRCIRR3cEOV5O/) |
 | PRD Ringkas: Problem, Proposal, Plan | Notion | Fitur baru yang butuh dokumen singkat dan checklist sebelum rilis | [Buka](https://app.notion.com/p/Product-Requirement-Doc-af28fb7b0ec6826195a681aa1930caaa) |
 | PRD Produk Digital | Google Docs | Produk atau fitur software, lengkap dengan bisnis model, metrik, dan kebutuhan teknis | [Buka](https://docs.google.com/document/d/1zCunh7QoaCxjF7G4D9YcQndmp5ZMEKAd/edit) · [Unduh .docx](https://docs.google.com/document/d/1zCunh7QoaCxjF7G4D9YcQndmp5ZMEKAd/export?format=docx) |
+| PRD Tim Agile (Confluence) | Google Docs | Tim yang kerja per sprint dan memakai Jira: objective, metrik, user story, sampai open questions | [Buka](https://docs.google.com/document/d/1ykJGRSwK7Ae467ujpdfpzOQj25x3lexjWV5fPbw42o4/edit) · [Unduh .docx](https://docs.google.com/document/d/1ykJGRSwK7Ae467ujpdfpzOQj25x3lexjWV5fPbw42o4/export?format=docx) |
 | PRD Produk Fisik dan IoT | Google Docs | Hardware atau perangkat pintar: material, sertifikasi, firmware, sampai biaya produksi | [Buka](https://docs.google.com/document/d/1BVt3CiIfXOAXgu64TtTud_EVI1q-NyIKOjtn5mBNoZY/edit) · [Unduh .docx](https://docs.google.com/document/d/1BVt3CiIfXOAXgu64TtTud_EVI1q-NyIKOjtn5mBNoZY/export?format=docx) |
 
 ## Contoh PRD yang sudah diisi
@@ -24,6 +25,7 @@ Kumpulan template dan contoh Product Requirements Document (PRD) untuk Product M
 - **Idenya masih mentah:** mulai dari PRD Canvas di FigJam.
 - **Fiturnya kecil dan perlu cepat jalan:** pakai PRD Ringkas di Notion.
 - **Produknya aplikasi atau website:** pakai PRD Produk Digital.
+- **Timnya kerja per sprint pakai Jira:** pakai PRD Tim Agile.
 - **Produknya berupa barang atau perangkat:** pakai PRD Produk Fisik dan IoT.
 - **Belum pernah menulis PRD:** baca dulu contoh PRD Lamaran Cepat, karena alurnya paling lengkap.
 
@@ -44,6 +46,7 @@ Repo ini berisi kumpulan link. Hak cipta setiap template tetap milik pembuatnya.
 - PRD Canvas berasal dari template bawaan FigJam (Figma).
 - PRD Ringkas berasal dari template Notion.
 - PRD Produk Digital berasal dari Ship It (getshipit.com).
+- PRD Tim Agile berasal dari template Confluence (Atlassian), dipindahkan ke Google Docs.
 - PRD Produk Fisik dan IoT: pembuat aslinya belum diketahui. Kalau kamu tahu sumbernya, kabari lewat Issues supaya kreditnya bisa ditambahkan.
 
 Ada link yang rusak, atau punya template PRD lain yang layak masuk? Buka Issue atau Pull Request di repo ini.
