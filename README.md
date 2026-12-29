@@ -41,7 +41,7 @@ Repo ini berisi kumpulan link. Hak cipta setiap template tetap milik pembuatnya.
 
 - PRD Canvas berasal dari template bawaan FigJam (Figma).
 - PRD Ringkas berasal dari template Notion.
-- PRD Produk Digital berasal dari [Ship It](https://www.getshipit.com).
+- PRD Produk Digital berasal dari Ship It (getshipit.com).
 - PRD Produk Fisik dan IoT: pembuat aslinya belum diketahui. Kalau kamu tahu sumbernya, kabari lewat Issues supaya kreditnya bisa ditambahkan.
 
 Ada link yang rusak, atau punya template PRD lain yang layak masuk? Buka Issue atau Pull Request di repo ini.
