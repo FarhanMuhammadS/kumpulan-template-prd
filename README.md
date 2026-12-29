@@ -16,6 +16,7 @@ Kumpulan template dan contoh Product Requirements Document (PRD) untuk Product M
 | Contoh | Format | Yang bisa dipelajari | Link |
 | --- | --- | --- | --- |
 | PRD Lamaran Cepat (Quick Apply) | Google Docs | Cara menulis background dari data funnel, success metrics per rilis, asumsi, prioritas MVP, dan user story dengan acceptance criteria | [Buka](https://docs.google.com/document/d/1k_UPfH33q2ntyP2Gl5AT9djG41siVUpjY9snTjnzP_E/edit) |
+| PRD Alur Percakapan AI Agent | Google Docs | Cara menulis alur chat WhatsApp untuk AI agent: trigger, contoh pesan, respons, penanganan error, dan open questions. Nama brand di dalamnya fiktif | [Buka](https://docs.google.com/document/d/1ObZ01JBe8xGBjUQYRbVVl7RqzH4-Eb0VQlKAGdnhgC0/edit) |
 | PRD Aplikasi Konseling | Google Docs | Cara menulis objective, requirement per halaman, user story, acceptance criteria, user flow, dan out of scope | [Buka](https://docs.google.com/document/d/1mIHDU-cmgHmigLearpE0uMIeoSRyoksL311_HfCWHdg/edit) |
 
 ## Pilih yang mana?
