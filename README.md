@@ -15,6 +15,7 @@ Kumpulan template dan contoh Product Requirements Document (PRD) untuk Product M
 
 | Contoh | Format | Yang bisa dipelajari | Link |
 | --- | --- | --- | --- |
+| PRD Lamaran Cepat (Quick Apply) | Google Docs | Cara menulis background dari data funnel, success metrics per rilis, asumsi, prioritas MVP, dan user story dengan acceptance criteria | [Buka](https://docs.google.com/document/d/1k_UPfH33q2ntyP2Gl5AT9djG41siVUpjY9snTjnzP_E/edit) |
 | PRD Aplikasi Konseling | Google Docs | Cara menulis objective, requirement per halaman, user story, acceptance criteria, user flow, dan out of scope | [Buka](https://docs.google.com/document/d/1mIHDU-cmgHmigLearpE0uMIeoSRyoksL311_HfCWHdg/edit) |
 
 ## Pilih yang mana?
@@ -23,7 +24,7 @@ Kumpulan template dan contoh Product Requirements Document (PRD) untuk Product M
 - **Fiturnya kecil dan perlu cepat jalan:** pakai PRD Ringkas di Notion.
 - **Produknya aplikasi atau website:** pakai PRD Produk Digital.
 - **Produknya berupa barang atau perangkat:** pakai PRD Produk Fisik dan IoT.
-- **Belum pernah menulis PRD:** baca dulu contoh PRD Aplikasi Konseling.
+- **Belum pernah menulis PRD:** baca dulu contoh PRD Lamaran Cepat, karena alurnya paling lengkap.
 
 ## Cara pakai
 
